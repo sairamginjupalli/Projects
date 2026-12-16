@@ -1,13 +1,177 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fafc;
+            color: #202124;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 70px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #64748b;
+            font-size: 16px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+        }
+
+        .icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 24px;
+            margin-bottom: 22px;
+        }
+
+        .green {
+            background: #e8f5ec;
+        }
+
+        .blue {
+            background: #eaf0fc;
+        }
+
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            flex: 1;
+        }
+
+        .button {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #202124;
+            color: white;
+            padding: 13px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .button:hover {
+            background: #404348;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 40px 18px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <a href="./DayTrack/">Open Daily Tracker</a>
-    <h1>My Projects</h1>
-    <a href="./SaveLinks/">Open SaveLinks</a>
-    <br><br>
-    
+
+    <main class="container">
+
+        <header>
+            <h1>My Projects</h1>
+            <p>A personal collection of useful tools.</p>
+        </header>
+
+        <section class="projects">
+
+            <article class="card">
+                <div class="icon green">📅</div>
+                <h2>DayTrack</h2>
+                <p>
+                    Track your daily habits, manage routines
+                    and monitor your weekly progress.
+                </p>
+                <a class="button" href="./DayTrack/">
+                    Open DayTrack &rarr;
+                </a>
+            </article>
+
+            <article class="card">
+                <div class="icon blue">🔖</div>
+                <h2>SaveLinks</h2>
+                <p>
+                    Save, organize and revisit your important
+                    links in one convenient place.
+                </p>
+                <a class="button" href="./SaveLinks/">
+                    Open SaveLinks &rarr;
+                </a>
+            </article>
+
+        </section>
+
+        <footer>
+            Built by Sairam Ginjupalli
+        </footer>
+
+    </main>
+
 </body>
 </html>
